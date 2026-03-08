@@ -7,7 +7,7 @@ const METRIC_CATEGORIES = {
   Video: ['videoPlays', 'videoHookRate', 'videoHoldRate', 'videoP25', 'videoP50', 'videoP75', 'videoP100'],
   Engagement: ['likes', 'comments', 'shares', 'saves'],
   Conversion: ['purchases', 'leads', 'addToCart', 'costPerPurchase', 'roas'],
-  'Superads Scores': ['clickScore', 'conversionScore', 'engagementScore', 'holdScore', 'hookScore'],
+  'Vendasta Scores': ['clickScore', 'conversionScore', 'engagementScore', 'holdScore', 'hookScore'],
 };
 
 interface MetricPickerProps {

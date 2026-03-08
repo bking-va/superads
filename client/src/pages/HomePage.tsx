@@ -87,7 +87,7 @@ export function HomePage() {
           <h1 className="text-2xl font-bold text-gray-900">
             Good {greeting()}, {firstName} 👋
           </h1>
-          <p className="text-gray-500 mt-1">Welcome to Superads — simple and powerful ad analytics for modern marketing teams.</p>
+          <p className="text-gray-500 mt-1">Welcome to Vendasta Ads — simple and powerful ad analytics for modern marketing teams.</p>
         </div>
 
         {/* Upgrade banner - free plan */}

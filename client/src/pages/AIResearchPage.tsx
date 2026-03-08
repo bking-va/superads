@@ -238,7 +238,7 @@ export function AIResearchPage() {
 
   return (
     <div className="flex flex-col h-full overflow-hidden">
-      <Header breadcrumbs={[{ label: 'Superads AI' }]} showAI={false} />
+      <Header breadcrumbs={[{ label: 'Vendasta AI' }]} showAI={false} />
 
       <div className="flex-1 overflow-hidden flex flex-col">
         {messages.length === 0 ? (

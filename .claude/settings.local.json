@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest client -- --template react-ts)",
+      "Bash(npm install)",
+      "Bash(npm install -D tailwindcss postcss autoprefixer @tailwindcss/forms)",
+      "Bash(npm install recharts lucide-react react-router-dom date-fns clsx)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(node_modules/.bin/tailwindcss init -p)",
+      "Bash(npm install @tailwindcss/vite)",
+      "Bash(npm run build)",
+      "Bash(gh repo create superads --public --description \"Superads — Ad Analytics & Creative Intelligence Platform\" --source . --remote origin --push)"
+    ]
+  }
+}

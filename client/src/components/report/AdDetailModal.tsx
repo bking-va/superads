@@ -152,9 +152,9 @@ export function AdDetailModal({ item, onClose }: AdDetailModalProps) {
               </div>
             </MetricSection>
 
-            {/* Superads Scores */}
+            {/* Vendasta Scores */}
             {item.scores && (
-              <MetricSection title="Superads Scores">
+              <MetricSection title="Vendasta Scores">
                 <div className="space-y-3 py-2">
                   <ScoreBar label="Click Score" score={item.scores.clickScore} />
                   <ScoreBar label="Conversion Score" score={item.scores.conversionScore} />

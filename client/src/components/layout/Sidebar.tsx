@@ -49,7 +49,7 @@ export function Sidebar({ boards, plan }: SidebarProps) {
           <div className="w-7 h-7 bg-[#1a3a2a] rounded-lg flex items-center justify-center">
             <Sparkles size={14} className="text-white" />
           </div>
-          <span className="font-bold text-[#1a3a2a] text-lg">Superads</span>
+          <span className="font-bold text-[#1a3a2a] text-lg">Vendasta Ads</span>
         </div>
         {/* Org selector */}
         <button className="flex items-center gap-2 w-full px-2 py-1.5 rounded-lg hover:bg-gray-200 transition-colors text-left">
@@ -69,7 +69,7 @@ export function Sidebar({ boards, plan }: SidebarProps) {
         <Link to="/research" className={`${navItemClass('/research')} justify-between`}>
           <div className="flex items-center gap-2.5">
             <Sparkles size={16} />
-            <span>Superads AI</span>
+            <span>Vendasta AI</span>
           </div>
           <span className="text-[10px] font-bold bg-[#1a3a2a] text-white px-1.5 py-0.5 rounded-full">BETA</span>
         </Link>

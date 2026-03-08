@@ -9,7 +9,8 @@
       "Bash(node_modules/.bin/tailwindcss init -p)",
       "Bash(npm install @tailwindcss/vite)",
       "Bash(npm run build)",
-      "Bash(gh repo create superads --public --description \"Superads — Ad Analytics & Creative Intelligence Platform\" --source . --remote origin --push)"
+      "Bash(gh repo create superads --public --description \"Superads — Ad Analytics & Creative Intelligence Platform\" --source . --remote origin --push)",
+      "mcp__Claude_Preview__preview_start"
     ]
   }
 }
